@@ -23,4 +23,12 @@ Team !
 
 <img src='Electric Diya/team-work.png' style="border-radius:20px; border:2px solid orange">
 
-### Presentation videos will be pushed soon !
+### Scan the QR codes for Presentation videos !
+
+<a style="font-size:30px" src="" alt="">Electric Diya - Presentation Video</a>
+<img src='Electric-Diya-QR.png' style="border-radius:20px; border:2px solid orange">
+
+<a style="font-size:30px" src="" alt="">Wet n Dry Seperator - Presentation Video</a>
+<img src='Electric-Diya-QR.png' style="border-radius:20px; border:2px solid orange">
+
+# Thanks 🙏🏻
