@@ -31,6 +31,6 @@ Team !
 <br>
 <a style="font-size:30px" src="https://youtu.be/OBZcYw5wnws?si=MXbgVugnvA_na5oD" alt="">Wet n Dry Seperator - Presentation Video</a>
 <br>
-<img src='Electric-Diya-QR.png' style="border-radius:20px; border:2px solid orange">
+<img src='Wet-n-dry-seperator.png' style="border-radius:20px; border:2px solid orange">
 
 # Thanks 🙏🏻
