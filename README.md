@@ -26,9 +26,11 @@ Team !
 ### Scan the QR codes for Presentation videos !
 
 <a style="font-size:30px" src="https://youtu.be/OBZcYw5wnws?si=MXbgVugnvA_na5oD" alt="">Electric Diya - Presentation Video</a>
+<br>
 <img src='Electric-Diya-QR.png' style="border-radius:20px; border:2px solid orange">
-
+<br>
 <a style="font-size:30px" src="https://youtu.be/OBZcYw5wnws?si=MXbgVugnvA_na5oD" alt="">Wet n Dry Seperator - Presentation Video</a>
+<br>
 <img src='Electric-Diya-QR.png' style="border-radius:20px; border:2px solid orange">
 
 # Thanks 🙏🏻
